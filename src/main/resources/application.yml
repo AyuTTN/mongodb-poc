@@ -1,0 +1,14 @@
+spring:
+    application:
+        name: mongodb-demo
+    data:
+        mongodb:
+          host: localhost
+          port: 27017
+          database: movieflix
+          auto-index-creation: true
+logging:
+  level:
+    com:
+        ayush:
+            mongodbdemo: DEBUG
